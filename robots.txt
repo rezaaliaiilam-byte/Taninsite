@@ -1,0 +1,64 @@
+# ============================================================
+# robots.txt — طنین غرب (neonava)
+# [سئو] اصلاح‌شده: Googlebot-News + مسدود کردن URL تکراری
+# ============================================================
+
+User-agent: *
+Allow: /
+Disallow: /panel/
+Disallow: /core/
+Disallow: /database/
+Disallow: /logs/
+Disallow: /uploads/
+Disallow: /debug_edit.php
+Disallow: /create_admin.php
+Disallow: /reset_admin_password.php
+
+# [سئو] مسدود کردن URL های کثیف — جلوگیری از ایندکس شدن نسخه تکراری
+Disallow: /single.php
+Disallow: /category.php
+Disallow: /tag.php
+Disallow: /author.php
+Disallow: /archive.php
+Disallow: /authors.php
+Disallow: /about.php
+Disallow: /contact.php
+Disallow: /search.php
+Disallow: /editor-picks.php
+
+# [سئو] مسدود کردن پارامترهای بی‌ارزش برای سئو
+Disallow: /search?*page=
+
+Crawl-delay: 1
+
+# ─── Google ─────────────────────────────────────────────────
+User-agent: Googlebot
+Allow: /
+Disallow: /panel/
+Disallow: /core/
+Disallow: /database/
+Disallow: /logs/
+Disallow: /single.php
+Disallow: /category.php
+Disallow: /tag.php
+Disallow: /author.php
+
+# ─── Google News ────────────────────────────────────────────
+# [سئو] Googlebot-News فقط به /news/ دسترسی دارد
+User-agent: Googlebot-News
+Allow: /news/
+Allow: /category/
+Disallow: /panel/
+Disallow: /search
+Disallow: /archive
+Disallow: /tag/
+
+# ─── Bing ───────────────────────────────────────────────────
+User-agent: Bingbot
+Allow: /
+Disallow: /panel/
+Crawl-delay: 2
+
+# ─── Sitemap ────────────────────────────────────────────────
+# این خط را با دامنه واقعی تنظیم کنید
+Sitemap: https://yourdomain.ir/sitemap.xml

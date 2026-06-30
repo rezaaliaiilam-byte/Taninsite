@@ -1,0 +1,110 @@
+Folder PATH listing
+Volume serial number is 546A-87D3
+C:.
+|   .htaccess
+|   404.php
+|   about.php
+|   archive.php
+|   author.php
+|   authors.php
+|   category.php
+|   contact.php
+|   editor-picks.php
+|   feed.php
+|   htaccess
+|   index.php
+|   INSTALL.md
+|   package.json
+|   panel_settings_save.php
+|   README_DEPLOY.md
+|   robots.txt
+|   search.php
+|   sidebar.php
+|   single.php
+|   sitemap.xml.php
+|   structure.txt
+|   tag.php
+|   tailwind.config.js
+|   
++---core
+|       auth.php
+|       db.php
+|       footer.php
+|       functions.php
+|       header.php
+|       mail.php
+|       
++---database
+|       neonava_db.sql
+|       
++---logs
+|       .gitkeep
+|       .htaccess
+|       php_errors.log
+|       
++---panel
+|   |   dashboard.php
+|   |   login.php
+|   |   logout.php
+|   |   mobile-nav.php
+|   |   sidebar-nav.php
+|   |   
+|   +---assets
+|   |       admin-datepicker.css
+|   |       admin-datepicker.js
+|   |       admin.css
+|   |       admin.js
+|   |       
+|   +---authors
+|   |       create.php
+|   |       delete.php
+|   |       edit.php
+|   |       index.php
+|   |       
+|   +---categories
+|   |       create.php
+|   |       edit.php
+|   |       index.php
+|   |       
+|   +---comments
+|   |       approve.php
+|   |       index.php
+|   |       
+|   +---media
+|   |       delete.php
+|   |       gallery-api.php
+|   |       index.php
+|   |       upload.php
+|   |       
+|   +---posts
+|   |       create.php
+|   |       delete.php
+|   |       duplicate.php
+|   |       edit.php
+|   |       index.php
+|   |       
+|   +---quotes
+|   |       index.php
+|   |       
+|   +---settings
+|   |       index.php
+|   |       settings_save.php
+|   |       
+|   \---tags
+|           index.php
+|           
++---static
+|   +---css
+|   |       main.css
+|   |       tailwind-input.css
+|   |       
+|   +---img
+|   |       favicon.ico
+|   |       favicon.svg
+|   |       og-default.jpg
+|   |       
+|   \---js
+|           app.js
+|           
+\---uploads
+        .htaccess
